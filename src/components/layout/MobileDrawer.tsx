@@ -81,7 +81,7 @@ export function MobileDrawer({ open, onClose }: MobileDrawerProps) {
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-brand-700 transition-colors hover:text-brand-900"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-brand-900/60 transition-colors hover:text-brand-900"
             aria-label="Close menu"
           >
             <IconX size={24} stroke={1.5} />

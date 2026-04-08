@@ -30,7 +30,7 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
             to={item.href}
             activeOptions={{ exact: item.href === "/" }}
             onClick={onNavigate}
-            className="block py-1.5 text-lg font-medium text-brand-700 transition-colors hover:text-brand-900 outline-none focus-visible:text-brand-900 focus-visible:nav-active"
+            className="block py-1.5 text-lg font-medium text-brand-900 transition-colors hover:text-brand-900 outline-none focus-visible:text-brand-900 focus-visible:nav-active"
             activeProps={{
               className: "text-brand-900 nav-active",
             }}
@@ -40,12 +40,12 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
         ))}
       </nav>
 
-      <div className="mt-auto pt-8 text-brand-700">
+      <div className="mt-auto pt-8 text-brand-900/60">
         {!mobile && (
           <>
             <div className="space-y-1 mb-3 text-xs leading-tight">
               {accountPanel.addressLines.map((line) => (
-                <p key={line} className="text-brand-700">
+                <p key={line} className="text-brand-900/60">
                   {line}
                 </p>
               ))}
@@ -54,7 +54,7 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
             <div className="space-y-1 mb-3 text-xs leading-tight">
               <a
                 href={accountPanel.phoneHref}
-                className="block text-brand-700 transition-colors hover:text-brand-500"
+                className="block text-brand-900/60 transition-colors hover:text-brand-900"
               >
                 {accountPanel.phoneLabel}
               </a>
@@ -63,7 +63,7 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
             <div className="space-y-1 mb-3 text-xs leading-tight">
               <a
                 href={accountPanel.emailHref}
-                className="block text-xs break-all text-brand-400 transition-colors hover:text-brand-500"
+                className="block text-xs break-all text-brand-900/30 transition-colors hover:text-brand-900/60"
               >
                 {accountPanel.emailLabel}
               </a>

@@ -11,15 +11,3 @@ export type NavItem = {
   href: AppRoutePath
   descriptor?: string
 }
-
-export type HomeMetric = {
-  label: string
-  value: string
-}
-
-export type HomeSection = {
-  eyebrow: string
-  title: string
-  body: string
-  metrics: HomeMetric[]
-}

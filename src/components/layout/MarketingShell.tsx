@@ -25,7 +25,7 @@ export function MarketingShell({ children }: MarketingShellProps) {
             <button
               type="button"
               onClick={() => setIsDrawerOpen(true)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-brand-700 transition-colors hover:text-brand-900"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-brand-900/60 transition-colors hover:text-brand-900"
               aria-expanded={isDrawerOpen}
               aria-controls="mobile-navigation"
               aria-label="Open menu"
