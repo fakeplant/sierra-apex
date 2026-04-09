@@ -23,7 +23,7 @@ export function HomeIntroPanel() {
       <button
         type="button"
         onClick={scrollToContent}
-        className="shimmer relative flex cursor-pointer flex-col items-center gap-1 pb-0 text-brand-900/50 transition-colors hover:text-brand-900/70"
+        className="shimmer relative flex cursor-pointer flex-col items-center gap-1 pb-0 text-stone-900/50 transition-colors hover:text-stone-900/70"
       >
         <span className="text-xs font-semibold uppercase tracking-[0.3em]">
           Learn more

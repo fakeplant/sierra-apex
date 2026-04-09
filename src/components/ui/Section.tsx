@@ -25,7 +25,7 @@ export function Section({
 }: SectionProps) {
   return (
     <section
-      className={`relative ${border ? "border-t border-brand-200" : ""} ${className}`}
+      className={`relative ${border ? "border-t border-stone-200" : ""} ${className}`}
     >
       {background && (
         <div className="absolute inset-0 overflow-hidden" aria-hidden="true">

@@ -30,16 +30,16 @@ export function Accordion({ items }: AccordionProps) {
       {items.map((item, index) => {
         const isOpen = openIndices.has(index);
         return (
-          <div key={index} className="border-b border-brand-200">
+          <div key={index} className="border-b border-stone-200">
             <button
               type="button"
               onClick={() => toggle(index)}
               className="flex w-full items-start justify-between gap-4 py-6 text-left transition-colors"
             >
-              <span className="font-serif text-xl tracking-tight text-brand-900 md:text-2xl">
+              <span className="font-serif text-xl tracking-tight text-stone-900 md:text-2xl">
                 {item.question}
               </span>
-              <span className="mt-1 shrink-0 text-brand-900/50">
+              <span className="mt-1 shrink-0 text-stone-900/50">
                 {isOpen ? (
                   <IconMinus size={18} stroke={1.5} />
                 ) : (
@@ -54,7 +54,7 @@ export function Accordion({ items }: AccordionProps) {
               }}
             >
               <div className="overflow-hidden">
-                <p className="pb-6 text-sm leading-7 text-brand-900/70 md:text-base md:leading-8">
+                <p className="pb-6 text-sm leading-7 text-stone-900/70 md:text-base md:leading-8">
                   {item.answer}
                 </p>
               </div>

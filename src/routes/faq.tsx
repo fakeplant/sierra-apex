@@ -22,7 +22,7 @@ function FaqPage() {
 
   return (
     <div>
-      <Section border={false} width="narrow" className="pt-12 md:pt-20 lg:pt-24">
+      <Section border={false} className="pt-12 md:pt-20 lg:pt-24">
         <Reveal>
           <Eyebrow>FAQ</Eyebrow>
           <Title size="xl" as="h1" className="mt-5">

@@ -59,12 +59,12 @@ function HomePage() {
             </Title>
           </Reveal>
 
-          <div className="mt-12 grid gap-px overflow-hidden rounded border border-brand-200 bg-brand-200 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-px overflow-hidden rounded border border-stone-200 bg-stone-200 md:grid-cols-2 lg:grid-cols-3">
             {featuredServices.map((service) => (
               <Reveal key={service.title}>
                 <Link
                   to={service.href}
-                  className="group flex h-full flex-col bg-brand-50 p-7 transition-colors hover:bg-brand-100/60"
+                  className="group flex h-full flex-col bg-stone-50 p-7 transition-colors hover:bg-stone-100/60"
                 >
                   <Title size="sm" as="h3" className="leading-snug">
                     {service.title}
@@ -72,7 +72,7 @@ function HomePage() {
                   <Text size="sm" className="mt-2 flex-1">
                     {service.description}
                   </Text>
-                  <span className="mt-4 text-xs font-semibold text-brand-500 opacity-0 transition-opacity group-hover:opacity-100">
+                  <span className="mt-4 text-xs font-semibold text-blue-900 opacity-0 transition-opacity group-hover:opacity-100">
                     Learn more &rarr;
                   </span>
                 </Link>
@@ -93,15 +93,17 @@ function HomePage() {
             <div className="grid gap-10 lg:grid-cols-2">
               <div>
                 <Eyebrow>{aboutSnippet.eyebrow}</Eyebrow>
-                <blockquote className="mt-6 max-w-lg font-serif text-2xl leading-snug tracking-[-0.02em] text-brand-900 md:text-3xl">
+                <blockquote className="mt-6 max-w-lg font-serif text-2xl leading-snug tracking-[-0.02em] text-stone-900 md:text-3xl">
                   &ldquo;{aboutSnippet.quote}&rdquo;
                 </blockquote>
-                <p className="mt-4 text-sm text-brand-900/50">
+                <p className="mt-4 text-sm text-stone-900/50">
                   &mdash; {aboutSnippet.attribution}
                 </p>
               </div>
               <div className="flex flex-col justify-center">
-                <Text className="text-pretty">{aboutSnippet.body}</Text>
+                <Text className="text-pretty" tone={3}>
+                  {aboutSnippet.body}
+                </Text>
                 <CrossLink to="/advisors" className="mt-6">
                   Meet Jeff Sinclair
                 </CrossLink>
@@ -119,11 +121,11 @@ function HomePage() {
             </Title>
           </Reveal>
 
-          <div className="mt-12 grid gap-px overflow-hidden rounded border border-brand-200 bg-brand-200 md:grid-cols-3">
+          <div className="mt-12 grid gap-px overflow-hidden rounded border border-stone-200 bg-stone-200 md:grid-cols-3">
             {processSteps.map((step) => (
               <Reveal key={step.step}>
-                <article className="flex h-full flex-col bg-brand-50 p-8 md:p-10">
-                  <p className="font-serif text-4xl leading-none tracking-[-0.04em] text-brand-900/15">
+                <article className="flex h-full flex-col bg-stone-50 p-8 md:p-10">
+                  <p className="font-serif text-4xl leading-none tracking-[-0.04em] text-stone-900/15">
                     {step.step}
                   </p>
                   <Title size="sm" as="h3" className="mt-4">

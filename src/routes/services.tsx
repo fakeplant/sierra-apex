@@ -22,29 +22,15 @@ export const Route = createFileRoute("/services")({
 function ServiceCard({ service }: { service: ServiceItem }) {
   return (
     <article>
-      <div className="mb-5 h-36 overflow-hidden rounded bg-brand-100/60">
+      <div className="mb-5 h-36 overflow-hidden rounded bg-stone-100/60">
         <MiniChart variant={service.chart} />
       </div>
       <Title size="sm" as="h3">
         {service.title}
       </Title>
       <Text size="sm" className="mt-2">
-        {service.summary}
+        {service.description}
       </Text>
-      <ul className="mt-3 space-y-1.5">
-        {service.highlights.map((h) => (
-          <li
-            key={h}
-            className="flex items-start gap-2 text-sm leading-6 text-brand-900/70"
-          >
-            <span className="mt-2 block h-1 w-1 shrink-0 rounded-full bg-brand-500" />
-            {h}
-          </li>
-        ))}
-      </ul>
-      <p className="mt-3 text-xs leading-6 text-brand-900/50 italic">
-        {service.detail}
-      </p>
     </article>
   );
 }

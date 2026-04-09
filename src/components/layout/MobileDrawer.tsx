@@ -74,14 +74,14 @@ export function MobileDrawer({ open, onClose }: MobileDrawerProps) {
       aria-modal="true"
       role="dialog"
     >
-      <div ref={panelRef} className="drawer-panel absolute inset-0 bg-brand-50">
+      <div ref={panelRef} className="drawer-panel absolute inset-0 bg-stone-50">
         <div className="flex items-center justify-between px-5 py-4">
           <div className="h-10 w-12" />
           <button
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-brand-900/70 transition-colors hover:text-brand-900"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-stone-900/70 transition-colors hover:text-stone-900"
             aria-label="Close menu"
           >
             <IconX size={24} stroke={1.5} />

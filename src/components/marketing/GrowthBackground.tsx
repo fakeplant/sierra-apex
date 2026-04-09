@@ -31,6 +31,8 @@ export function GrowthBackground() {
       { baseY: 0.32, amplitude: 0.1, speed: 0.05, phase: 4, opacity: 0.07 },
     ];
 
+    const brandRgb = "23, 23, 23";
+
     const draw = () => {
       const w = canvas.getBoundingClientRect().width;
       const h = canvas.getBoundingClientRect().height;
@@ -40,7 +42,7 @@ export function GrowthBackground() {
       const scrollOffset = time * 0.15;
 
       // Draw grid - shifts upward over time
-      ctx.strokeStyle = "rgba(153, 104, 77, 0.1)";
+      ctx.strokeStyle = `rgba(${brandRgb}, 0.1)`;
       ctx.lineWidth = 1;
 
       // Vertical lines
@@ -56,7 +58,7 @@ export function GrowthBackground() {
       for (let y = -cellSize + yOffset; y <= h + cellSize; y += cellSize) {
         // Fade out toward bottom
         const fade = 1 - Math.max(0, Math.min(1, y / (h * 0.7)));
-        ctx.strokeStyle = `rgba(153, 104, 77, ${0.1 * fade})`;
+        ctx.strokeStyle = `rgba(${brandRgb}, ${0.1 * fade})`;
         ctx.beginPath();
         ctx.moveTo(0, y);
         ctx.lineTo(w, y);
@@ -66,7 +68,7 @@ export function GrowthBackground() {
       // Draw growth lines
       for (const curve of curves) {
         ctx.beginPath();
-        ctx.strokeStyle = `rgba(153, 104, 77, ${curve.opacity})`;
+        ctx.strokeStyle = `rgba(${brandRgb}, ${curve.opacity})`;
         ctx.lineWidth = 1.5;
 
         for (let x = 0; x <= w; x += 2) {
@@ -92,8 +94,8 @@ export function GrowthBackground() {
         ctx.lineTo(0, h);
         ctx.closePath();
         const gradient = ctx.createLinearGradient(0, 0, 0, h);
-        gradient.addColorStop(0, `rgba(153, 104, 77, ${curve.opacity * 0.3})`);
-        gradient.addColorStop(1, "rgba(153, 104, 77, 0)");
+        gradient.addColorStop(0, `rgba(${brandRgb}, ${curve.opacity * 0.3})`);
+        gradient.addColorStop(1, `rgba(${brandRgb}, 0)`);
         ctx.fillStyle = gradient;
         ctx.fill();
       }

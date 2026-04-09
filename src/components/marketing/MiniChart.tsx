@@ -23,7 +23,7 @@ type MiniChartProps = {
   className?: string;
 };
 
-const BRAND = { r: 153, g: 104, b: 77 };
+let BRAND = { r: 20, g: 71, b: 230 };
 
 function drawGrowth(
   ctx: CanvasRenderingContext2D,

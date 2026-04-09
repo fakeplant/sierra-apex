@@ -1,21 +1,21 @@
-import { createFileRoute } from "@tanstack/react-router"
-import { useDocumentMeta } from "../hooks/useDocumentMeta"
-import { Reveal } from "../components/marketing/Reveal"
-import { Section } from "../components/ui/Section"
-import { Title } from "../components/ui/Title"
-import { Text } from "../components/ui/Text"
-import { Eyebrow } from "../components/ui/Eyebrow"
-import { CrossLink } from "../components/ui/CrossLink"
-import { IconDownload } from "@tabler/icons-react"
+import { createFileRoute } from "@tanstack/react-router";
+import { useDocumentMeta } from "../hooks/useDocumentMeta";
+import { Reveal } from "../components/marketing/Reveal";
+import { Section } from "../components/ui/Section";
+import { Title } from "../components/ui/Title";
+import { Text } from "../components/ui/Text";
+import { Eyebrow } from "../components/ui/Eyebrow";
+import { CrossLink } from "../components/ui/CrossLink";
+import { IconDownload } from "@tabler/icons-react";
 import {
   firmStory,
   differentiators,
   advisorProfile,
-} from "../content/advisors"
+} from "../content/advisors";
 
 export const Route = createFileRoute("/advisors")({
   component: AdvisorsPage,
-})
+});
 
 function AdvisorsPage() {
   useDocumentMeta({
@@ -23,7 +23,7 @@ function AdvisorsPage() {
     description:
       "Discover how Sierra Apex Wealth Advisors partners with professionals for comprehensive financial planning.",
     canonical: "/advisors",
-  })
+  });
 
   return (
     <div>
@@ -58,26 +58,13 @@ function AdvisorsPage() {
 
         <Reveal>
           <div className="mt-12">
-            <div className="flex overflow-hidden rounded border border-brand-200 bg-brand-100/40">
-              <div className="flex shrink-0 items-start justify-center self-stretch bg-brand-200/60 p-6">
-                <div className="flex aspect-square w-48 flex-col items-center justify-center gap-2 rounded bg-brand-300/30 text-brand-900/20">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth={1}
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="h-12 w-12"
-                  >
-                    <circle cx="12" cy="8" r="4" />
-                    <path d="M20 21a8 8 0 0 0-16 0" />
-                  </svg>
-                  <span className="text-[10px] font-semibold uppercase tracking-widest">
-                    Headshot
-                  </span>
-                </div>
+            <div className="flex overflow-hidden rounded border border-stone-200 bg-stone-100/40">
+              <div className="shrink-0 self-start p-6 pr-0">
+                <img
+                  src="/jeff-sinclair.jpg"
+                  alt="Jeff Sinclair"
+                  className="aspect-square w-[200px] rounded object-cover"
+                />
               </div>
 
               <div className="min-w-0 p-6 md:p-8">
@@ -91,7 +78,7 @@ function AdvisorsPage() {
                   {advisorProfile.phone}
                 </Text>
 
-                <div className="mt-4 space-y-3 border-t border-brand-200 pt-4">
+                <div className="mt-4 space-y-3 border-t border-stone-200 pt-4">
                   {advisorProfile.bio.map((p, i) => (
                     <Text key={i} size="sm">
                       {p}
@@ -102,7 +89,7 @@ function AdvisorsPage() {
                 <a
                   href="/jeff-sinclair.vcf"
                   download="Jeff Sinclair.vcf"
-                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-brand-700 underline underline-offset-2 hover:text-brand-900"
+                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-blue-900 underline underline-offset-2 hover:text-stone-900"
                 >
                   <IconDownload size={16} />
                   Download Contact
@@ -127,11 +114,11 @@ function AdvisorsPage() {
           </Text>
         </Reveal>
 
-        <div className="mt-12 grid gap-px overflow-hidden rounded border border-brand-200 bg-brand-200 md:grid-cols-2">
+        <div className="mt-12 grid gap-px overflow-hidden rounded border border-stone-200 bg-stone-200 md:grid-cols-2">
           {differentiators.map((d, i) => (
             <Reveal key={d.title}>
-              <article className="flex h-full flex-col bg-brand-50 p-8 md:p-10">
-                <p className="mb-4 font-serif text-3xl leading-none tracking-[-0.04em] text-brand-900/20">
+              <article className="flex h-full flex-col bg-stone-50 p-8 md:p-10">
+                <p className="mb-4 font-serif text-3xl leading-none tracking-[-0.04em] text-stone-900/20">
                   {String(i + 1).padStart(2, "0")}
                 </p>
                 <Title size="sm" as="h3">
@@ -170,5 +157,5 @@ function AdvisorsPage() {
         </Reveal>
       </Section>
     </div>
-  )
+  );
 }

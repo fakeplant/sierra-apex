@@ -2,7 +2,7 @@
 
 @utility nav-active {
   text-decoration-line: underline !important;
-  text-decoration-color: var(--color-brand-300) !important;
+  text-decoration-color: var(--color-stone-300) !important;
   text-decoration-thickness: 3px !important;
   text-underline-offset: 4px !important;
 }
@@ -66,24 +66,13 @@
 @theme {
   --font-sans: "SF Pro Display", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Miller Display", ui-serif, Georgia, serif;
-
-  /* Warm neutral palette derived from brand color #99684d */
-  --color-brand-50: #faf7f5;
-  --color-brand-100: #f3ede8;
-  --color-brand-200: #e6dbd1;
-  --color-brand-300: #d4c3b3;
-  --color-brand-400: #bfa28c;
-  --color-brand-500: #99684d;
-  --color-brand-600: #845a43;
-  --color-brand-700: #6e4b38;
-  --color-brand-800: #5a3e2f;
-  --color-brand-900: #3d2a20;
-  --color-brand-950: #231812;
 }
 
 :root {
+  /* RGB triplet for canvas/JS use — matches brand-900 */
+  --blue-rgb: 0, 120, 111;
   color-scheme: light;
-  background-color: var(--color-brand-50);
+  background-color: var(--color-stone-50);
   font-family: var(--font-sans);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -98,8 +87,8 @@ html {
 body {
   margin: 0;
   min-height: 100svh;
-  background: var(--color-brand-50);
-  color: var(--color-brand-950);
+  background: var(--color-stone-50);
+  color: var(--color-stone-950);
 }
 
 #root {
@@ -118,8 +107,8 @@ select {
 }
 
 ::selection {
-  background: rgba(153, 104, 77, 0.2);
-  color: var(--color-brand-950);
+  background: rgba(30, 58, 138, 0.15);
+  color: var(--color-blue-950);
 }
 
 .reveal {

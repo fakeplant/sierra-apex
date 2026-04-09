@@ -45,7 +45,11 @@ function ContactPage() {
               <div className="mt-6 space-y-5">
                 {/* Address */}
                 <div>
-                  <Text tone={2} size="xs" className="mb-1 font-semibold uppercase tracking-wider">
+                  <Text
+                    tone={2}
+                    size="xs"
+                    className="mb-1 font-semibold uppercase tracking-wider"
+                  >
                     Address
                   </Text>
                   {office.addressLines.map((line) => (
@@ -57,13 +61,17 @@ function ContactPage() {
 
                 {/* Phone */}
                 <div>
-                  <Text tone={2} size="xs" className="mb-1 font-semibold uppercase tracking-wider">
+                  <Text
+                    tone={2}
+                    size="xs"
+                    className="mb-1 font-semibold uppercase tracking-wider"
+                  >
                     Phone
                   </Text>
                   <Text tone={2}>
                     <a
                       href={advisor.phoneHref}
-                      className="text-brand-900/60 transition-colors hover:text-brand-900"
+                      className="text-stone-900/60 transition-colors hover:text-stone-900"
                     >
                       {advisor.phone}
                     </a>
@@ -72,7 +80,11 @@ function ContactPage() {
 
                 {/* Hours */}
                 <div>
-                  <Text tone={2} size="xs" className="mb-1 font-semibold uppercase tracking-wider">
+                  <Text
+                    tone={2}
+                    size="xs"
+                    className="mb-1 font-semibold uppercase tracking-wider"
+                  >
                     Office Hours
                   </Text>
                   {office.hours.map((h) => (
@@ -95,7 +107,7 @@ function ContactPage() {
             </div>
 
             {/* Map */}
-            <div className="overflow-hidden rounded-lg border border-brand-200">
+            <div className="overflow-hidden rounded-lg border border-stone-200">
               <iframe
                 src={mapEmbedUrl}
                 width="100%"

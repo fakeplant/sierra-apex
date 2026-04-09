@@ -7,9 +7,9 @@ type WordmarkProps = SVGProps<SVGSVGElement> & {
 };
 
 export function Wordmark({
-  titleColor = "text-brand-950",
-  subtitleColor = "text-brand-500",
-  iconColor = "text-brand-500",
+  titleColor = "text-stone-950",
+  subtitleColor = "text-blue-900",
+  iconColor = "text-blue-900",
   className = "",
   ...props
 }: WordmarkProps) {

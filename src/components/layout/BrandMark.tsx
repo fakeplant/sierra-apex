@@ -12,9 +12,9 @@ type BrandMarkProps = {
 export function BrandMark({
   compact = false,
   className = "",
-  iconColor = "text-brand-300",
-  titleColor = "text-brand-950",
-  subtitleColor = "text-brand-500",
+  iconColor = "text-stone-300",
+  titleColor = "text-stone-950",
+  subtitleColor = "text-blue-900",
 }: BrandMarkProps) {
   return (
     <div

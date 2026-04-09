@@ -19,7 +19,7 @@ function FooterLink({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="underline decoration-brand-900/30 underline-offset-2 transition-colors hover:text-brand-900 hover:decoration-brand-900/50"
+      className="underline decoration-stone-900/30 underline-offset-2 transition-colors hover:text-stone-900 hover:decoration-stone-900/50"
     >
       {children}
     </a>
@@ -30,34 +30,36 @@ export function SiteFooter({ hideCta = false }: { hideCta?: boolean }) {
   return (
     <footer>
       {/* CTA */}
-      {!hideCta && <Section>
-        <Reveal>
-          <div className="relative overflow-hidden rounded-lg bg-brand-100 px-8 py-14 text-center md:px-16 md:py-20">
-            <GrowthBackground />
-            <div className="relative">
-              <Eyebrow>{ctaBlock.eyebrow}</Eyebrow>
-              <Title size="md" className="mx-auto mt-4 max-w-xl">
-                {ctaBlock.headline}
-              </Title>
-              <Text className="mx-auto mt-4 max-w-lg">{ctaBlock.body}</Text>
-              <div className="mt-8 inline-flex">
-                <Link
-                  to={ctaBlock.buttonHref}
-                  className="inline-flex w-auto items-center justify-center rounded bg-brand-500 px-5 py-2.5 text-xs font-bold tracking-widest text-white! transition-colors hover:bg-brand-600"
-                >
-                  {ctaBlock.buttonLabel}
-                </Link>
+      {!hideCta && (
+        <Section>
+          <Reveal>
+            <div className="relative overflow-hidden rounded-lg bg-stone-100 px-8 py-14 text-center md:px-16 md:py-20">
+              <GrowthBackground />
+              <div className="relative">
+                <Eyebrow>{ctaBlock.eyebrow}</Eyebrow>
+                <Title size="md" className="mx-auto mt-4 max-w-xl">
+                  {ctaBlock.headline}
+                </Title>
+                <Text className="mx-auto mt-4 max-w-lg">{ctaBlock.body}</Text>
+                <div className="mt-8 inline-flex">
+                  <Link
+                    to={ctaBlock.buttonHref}
+                    className="inline-flex w-auto items-center justify-center rounded bg-blue-900 px-5 py-2.5 text-xs font-bold tracking-widest text-white! transition-colors hover:bg-blue-600"
+                  >
+                    {ctaBlock.buttonLabel}
+                  </Link>
+                </div>
               </div>
             </div>
-          </div>
-        </Reveal>
-      </Section>}
+          </Reveal>
+        </Section>
+      )}
 
       {/* Footer */}
-      <section className="border-t border-brand-200 bg-brand-100">
+      <section className="border-t border-stone-200 bg-stone-100">
         <div className="mx-auto max-w-5xl px-6 py-14 md:px-10">
           <Reveal>
-            <div className="space-y-4 text-xs leading-5 text-brand-900/50">
+            <div className="space-y-4 text-xs leading-5 text-stone-900/50">
               <p>
                 LPL{" "}
                 <FooterLink href="https://www.lpl.com/content/dam/lpl-www/documents/disclosures/lpl-financial-relationship-summary.pdf">

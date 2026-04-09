@@ -7,9 +7,9 @@ type ButtonProps = ComponentProps<"a"> & {
 };
 
 const styles: Record<ButtonVariant, string> = {
-  primary: "bg-brand-500 text-white! hover:bg-brand-600",
+  primary: "bg-blue-900 text-white! hover:bg-blue-600",
   secondary:
-    "border border-brand-300 text-brand-900 hover:text-brand-900 hover:border-brand-400 bg-brand-50",
+    "border border-stone-300 text-stone-900 hover:text-stone-900 hover:border-stone-400 bg-stone-50",
 };
 
 export function Button({
