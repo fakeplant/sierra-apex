@@ -54,6 +54,7 @@ function ServicesPage() {
     title: "Services",
     description:
       "Explore services like Portfolio Management, Retirement Strategies, and Risk Management from Sierra Apex Wealth Advisors.",
+    canonical: "/services",
   });
 
   return (

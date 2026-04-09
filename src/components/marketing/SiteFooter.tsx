@@ -1,10 +1,10 @@
+import { Link } from "@tanstack/react-router";
 import { Reveal } from "./Reveal";
 import { GrowthBackground } from "./GrowthBackground";
 import { Section } from "../ui/Section";
 import { Title } from "../ui/Title";
 import { Text } from "../ui/Text";
 import { Eyebrow } from "../ui/Eyebrow";
-import { Button } from "../ui/Button";
 import { ctaBlock } from "../../content/footer";
 
 function FooterLink({
@@ -26,11 +26,11 @@ function FooterLink({
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ hideCta = false }: { hideCta?: boolean }) {
   return (
     <footer>
       {/* CTA */}
-      <Section>
+      {!hideCta && <Section>
         <Reveal>
           <div className="relative overflow-hidden rounded-lg bg-brand-100 px-8 py-14 text-center md:px-16 md:py-20">
             <GrowthBackground />
@@ -41,14 +41,17 @@ export function SiteFooter() {
               </Title>
               <Text className="mx-auto mt-4 max-w-lg">{ctaBlock.body}</Text>
               <div className="mt-8 inline-flex">
-                <Button href={ctaBlock.buttonHref} className="w-auto">
+                <Link
+                  to={ctaBlock.buttonHref}
+                  className="inline-flex w-auto items-center justify-center rounded bg-brand-500 px-5 py-2.5 text-xs font-bold tracking-widest text-white! transition-colors hover:bg-brand-600"
+                >
                   {ctaBlock.buttonLabel}
-                </Button>
+                </Link>
               </div>
             </div>
           </div>
         </Reveal>
-      </Section>
+      </Section>}
 
       {/* Footer */}
       <section className="border-t border-brand-200 bg-brand-100">

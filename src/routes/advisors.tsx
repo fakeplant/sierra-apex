@@ -22,6 +22,7 @@ function AdvisorsPage() {
     title: "About",
     description:
       "Discover how Sierra Apex Wealth Advisors partners with professionals for comprehensive financial planning.",
+    canonical: "/advisors",
   })
 
   return (

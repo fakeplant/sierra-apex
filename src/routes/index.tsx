@@ -25,6 +25,7 @@ function HomePage() {
     title: "Home",
     description:
       "Sierra Apex Wealth Advisors — personalized financial planning in Rocklin, CA.",
+    canonical: "/",
   });
 
   return (

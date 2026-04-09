@@ -72,9 +72,9 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
         )}
 
         <div className={`flex flex-col gap-2 ${mobile ? "" : "mt-6"}`}>
-          <Button href="#" variant="primary">
+          <Link to="/contact" onClick={onNavigate} className="inline-flex w-full items-center justify-center rounded bg-brand-500 px-5 py-2.5 text-xs font-bold tracking-widest text-white! transition-colors hover:bg-brand-600">
             Schedule a Call
-          </Button>
+          </Link>
           <Button href="#" variant="secondary">
             Account View
           </Button>

@@ -17,6 +17,7 @@ function FaqPage() {
     title: "FAQ",
     description:
       "Find answers to common questions about our financial guidance and services.",
+    canonical: "/faq",
   })
 
   return (

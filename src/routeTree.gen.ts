@@ -13,6 +13,7 @@ import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as LplRouteImport } from './routes/lpl'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AdvisorsRouteImport } from './routes/advisors'
 import { Route as IndexRouteImport } from './routes/index'
 
@@ -36,6 +37,11 @@ const FaqRoute = FaqRouteImport.update({
   path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdvisorsRoute = AdvisorsRouteImport.update({
   id: '/advisors',
   path: '/advisors',
@@ -50,6 +56,7 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/advisors': typeof AdvisorsRoute
+  '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/lpl': typeof LplRoute
   '/resources': typeof ResourcesRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/advisors': typeof AdvisorsRoute
+  '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/lpl': typeof LplRoute
   '/resources': typeof ResourcesRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/advisors': typeof AdvisorsRoute
+  '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/lpl': typeof LplRoute
   '/resources': typeof ResourcesRoute
@@ -74,13 +83,28 @@ export interface FileRoutesById {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/advisors' | '/faq' | '/lpl' | '/resources' | '/services'
+  fullPaths:
+    | '/'
+    | '/advisors'
+    | '/contact'
+    | '/faq'
+    | '/lpl'
+    | '/resources'
+    | '/services'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/advisors' | '/faq' | '/lpl' | '/resources' | '/services'
+  to:
+    | '/'
+    | '/advisors'
+    | '/contact'
+    | '/faq'
+    | '/lpl'
+    | '/resources'
+    | '/services'
   id:
     | '__root__'
     | '/'
     | '/advisors'
+    | '/contact'
     | '/faq'
     | '/lpl'
     | '/resources'
@@ -90,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdvisorsRoute: typeof AdvisorsRoute
+  ContactRoute: typeof ContactRoute
   FaqRoute: typeof FaqRoute
   LplRoute: typeof LplRoute
   ResourcesRoute: typeof ResourcesRoute
@@ -126,6 +151,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/advisors': {
       id: '/advisors'
       path: '/advisors'
@@ -146,6 +178,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdvisorsRoute: AdvisorsRoute,
+  ContactRoute: ContactRoute,
   FaqRoute: FaqRoute,
   LplRoute: LplRoute,
   ResourcesRoute: ResourcesRoute,
