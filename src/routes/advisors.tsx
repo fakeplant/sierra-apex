@@ -1,6 +1,12 @@
-import { createFileRoute, Link } from "@tanstack/react-router"
+import { createFileRoute } from "@tanstack/react-router"
 import { useDocumentMeta } from "../hooks/useDocumentMeta"
 import { Reveal } from "../components/marketing/Reveal"
+import { Section } from "../components/ui/Section"
+import { Title } from "../components/ui/Title"
+import { Text } from "../components/ui/Text"
+import { Eyebrow } from "../components/ui/Eyebrow"
+import { CrossLink } from "../components/ui/CrossLink"
+import { IconDownload } from "@tabler/icons-react"
 import {
   firmStory,
   differentiators,
@@ -21,60 +27,39 @@ function AdvisorsPage() {
   return (
     <div>
       {/* Firm story hero */}
-      <section className="px-6 pt-12 pb-14 md:px-10 md:pt-20 lg:px-14 lg:pt-24">
+      <Section border={false} className="pt-12 md:pt-20 lg:pt-24">
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.38em] text-brand-900/30">
-            {firmStory.eyebrow}
-          </p>
-          <h1 className="mt-5 max-w-4xl font-serif text-5xl leading-none tracking-[-0.05em] text-brand-900 md:text-7xl">
+          <Eyebrow>{firmStory.eyebrow}</Eyebrow>
+          <Title size="xl" as="h1" className="mt-5 max-w-4xl">
             {firmStory.headline}
-          </h1>
+          </Title>
         </Reveal>
 
         <Reveal>
-          <div className="mt-10 grid gap-8 lg:grid-cols-2">
-            <div className="space-y-5">
-              {firmStory.paragraphs.slice(0, 2).map((p, i) => (
-                <p
-                  key={i}
-                  className="text-base leading-8 text-brand-900/60 md:text-lg"
-                >
-                  {p}
-                </p>
-              ))}
-            </div>
-            <div className="space-y-5">
-              {firmStory.paragraphs.slice(2).map((p, i) => (
-                <p
-                  key={i}
-                  className="text-base leading-8 text-brand-900/60 md:text-lg"
-                >
-                  {p}
-                </p>
-              ))}
-            </div>
+          <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:gap-12">
+            {firmStory.paragraphs.map((p, i) => (
+              <Text key={i} className="text-pretty">
+                {p}
+              </Text>
+            ))}
           </div>
         </Reveal>
-      </section>
+      </Section>
 
-      {/* Jeff Sinclair bio — moved above differentiators */}
-      <section className="border-t border-brand-200 px-6 py-14 md:px-10 lg:px-14">
+      {/* Jeff Sinclair bio */}
+      <Section>
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.38em] text-brand-900/30">
-            Meet the advisor
-          </p>
-          <h2 className="mt-5 max-w-xl font-serif text-4xl leading-none tracking-[-0.04em] text-brand-900 md:text-5xl">
+          <Eyebrow>Meet the advisor</Eyebrow>
+          <Title size="lg" className="mt-5 max-w-xl">
             The Professional Behind Your Strategy
-          </h2>
+          </Title>
         </Reveal>
 
         <Reveal>
-          <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_1.5fr]">
-            {/* Left — headshot + name card */}
-            <div>
-              {/* Headshot placeholder */}
-              <div className="mb-6 flex aspect-[4/5] items-center justify-center overflow-hidden rounded bg-brand-200/60">
-                <div className="flex flex-col items-center gap-3 text-brand-900/20">
+          <div className="mt-12">
+            <div className="flex overflow-hidden rounded border border-brand-200 bg-brand-100/40">
+              <div className="flex shrink-0 items-start justify-center self-stretch bg-brand-200/60 p-6">
+                <div className="flex aspect-square w-48 flex-col items-center justify-center gap-2 rounded bg-brand-300/30 text-brand-900/20">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 24"
@@ -83,81 +68,62 @@ function AdvisorsPage() {
                     strokeWidth={1}
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="h-16 w-16"
+                    className="h-12 w-12"
                   >
                     <circle cx="12" cy="8" r="4" />
                     <path d="M20 21a8 8 0 0 0-16 0" />
                   </svg>
-                  <span className="text-xs font-semibold uppercase tracking-widest">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest">
                     Headshot
                   </span>
                 </div>
               </div>
 
-              <div className="rounded border border-brand-200 bg-brand-100/40 p-8 md:p-10">
-                <p className="font-serif text-3xl tracking-[-0.03em] text-brand-900">
+              <div className="min-w-0 p-6 md:p-8">
+                <Title size="md" as="p">
                   {advisorProfile.name}
-                </p>
-                <p className="mt-1 text-sm font-medium text-brand-900/60">
+                </Title>
+                <Text size="sm" className="mt-1 font-medium">
                   {advisorProfile.title}
-                </p>
+                </Text>
+                <Text size="sm" className="mt-1">
+                  {advisorProfile.phone}
+                </Text>
 
-                <div className="mt-8 space-y-3 border-t border-brand-200 pt-6">
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.34em] text-brand-900/30">
-                      Phone
-                    </p>
-                    <p className="mt-1 text-sm text-brand-900/60">
-                      {advisorProfile.phone}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.34em] text-brand-900/30">
-                      Education
-                    </p>
-                    <p className="mt-1 text-sm text-brand-900/60">
-                      UCLA, B.A. Economics (Honors)
-                    </p>
-                  </div>
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.34em] text-brand-900/30">
-                      Location
-                    </p>
-                    <p className="mt-1 text-sm text-brand-900/60">
-                      Rocklin, California
-                    </p>
-                  </div>
+                <div className="mt-4 space-y-3 border-t border-brand-200 pt-4">
+                  {advisorProfile.bio.map((p, i) => (
+                    <Text key={i} size="sm">
+                      {p}
+                    </Text>
+                  ))}
                 </div>
-              </div>
-            </div>
 
-            {/* Right — bio */}
-            <div className="space-y-5">
-              {advisorProfile.bio.map((p, i) => (
-                <p
-                  key={i}
-                  className="text-base leading-8 text-brand-900/60 md:text-lg"
+                <a
+                  href="/jeff-sinclair.vcf"
+                  download="Jeff Sinclair.vcf"
+                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-brand-700 underline underline-offset-2 hover:text-brand-900"
                 >
-                  {p}
-                </p>
-              ))}
+                  <IconDownload size={16} />
+                  Download Contact
+                </a>
+              </div>
             </div>
           </div>
         </Reveal>
-      </section>
+      </Section>
 
       {/* The Sierra Apex Difference */}
-      <section className="border-t border-brand-200 px-6 py-14 md:px-10 lg:px-14">
+      <Section>
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.38em] text-brand-900/30">
-            Why I'm different
-          </p>
-          <h2 className="mt-5 max-w-xl font-serif text-4xl leading-none tracking-[-0.04em] text-brand-900 md:text-5xl">
+          <Eyebrow>Why I'm different</Eyebrow>
+          <Title size="lg" className="mt-5 max-w-xl">
             The Sierra Apex Difference
-          </h2>
-          <p className="mt-5 max-w-2xl text-base leading-8 text-brand-900/60">
-            There's no shortage of financial advisors. What's harder to find is one who truly specializes in your profession, your life stage, and the complexity that comes with it.
-          </p>
+          </Title>
+          <Text className="mt-5 max-w-2xl">
+            There's no shortage of financial advisors. What's harder to find is
+            one who truly specializes in your profession, your life stage, and
+            the complexity that comes with it.
+          </Text>
         </Reveal>
 
         <div className="mt-12 grid gap-px overflow-hidden rounded border border-brand-200 bg-brand-200 md:grid-cols-2">
@@ -167,47 +133,41 @@ function AdvisorsPage() {
                 <p className="mb-4 font-serif text-3xl leading-none tracking-[-0.04em] text-brand-900/20">
                   {String(i + 1).padStart(2, "0")}
                 </p>
-                <h3 className="font-serif text-xl tracking-[-0.02em] text-brand-900 md:text-2xl">
+                <Title size="sm" as="h3">
                   {d.title}
-                </h3>
-                <p className="mt-3 text-sm leading-7 text-brand-900/60">
+                </Title>
+                <Text size="sm" className="mt-3">
                   {d.body}
-                </p>
+                </Text>
               </article>
             </Reveal>
           ))}
         </div>
-      </section>
+      </Section>
 
       {/* Cross-link to services */}
-      <section className="border-t border-brand-200 px-6 py-14 md:px-10 lg:px-14">
+      <Section>
         <Reveal>
           <div className="grid items-center gap-8 lg:grid-cols-2">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.38em] text-brand-900/30">
-                What we do
-              </p>
-              <h2 className="mt-5 font-serif text-3xl leading-tight tracking-[-0.03em] text-brand-900 md:text-4xl">
+              <Eyebrow>What we do</Eyebrow>
+              <Title size="md" className="mt-5">
                 See the full range of services behind the strategy
-              </h2>
+              </Title>
             </div>
             <div>
-              <p className="text-base leading-8 text-brand-900/60">
+              <Text>
                 From portfolio management and retirement planning to estate
-                strategy and small business guidance — every service is
-                designed to work together as part of your plan.
-              </p>
-              <Link
-                to="/services"
-                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-500 transition-colors hover:text-brand-700"
-              >
+                strategy and small business guidance — every service is designed
+                to work together as part of your plan.
+              </Text>
+              <CrossLink to="/services" className="mt-5">
                 Explore all services
-                <span aria-hidden="true">&rarr;</span>
-              </Link>
+              </CrossLink>
             </div>
           </div>
         </Reveal>
-      </section>
+      </Section>
     </div>
   )
 }

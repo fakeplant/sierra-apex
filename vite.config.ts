@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { TanStackRouterVite } from '@tanstack/router-plugin/vite'
 
 export default defineConfig({
+  base: process.env.GITHUB_PAGES === 'true' ? '/sierra-apex/' : '/',
   plugins: [
     TanStackRouterVite({
       target: 'react',

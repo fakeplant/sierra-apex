@@ -19,11 +19,11 @@ export const planningIntro = {
   eyebrow: "What we do",
   title: "Planning-First. Peak-Focused.",
   tagline:
-    "Your Dedicated Financial Planner in the Sierra Foothills & Beyond",
+    "Sierra Foothills Financial Planning",
   lead:
     "At Sierra Apex Wealth Advisors, we partner with high-achieving professionals to turn complex financial lives into clear, confident futures. You've put in the work to reach this altitude — let's make sure your wealth rises with you.",
   description:
-    "We believe that true financial guidance starts with a plan, not a product. Every recommendation, strategy, and conversation begins with a deep understanding of where you are, where you want to go, and what it will take to get there. We work with clients in their highest-earning years through retirement, because that's where thoughtful planning has the greatest impact.",
+    "We believe that true financial guidance starts with a plan, not a product. Every recommendation, strategy, and conversation begins with a deep understanding of where you are, where you want to go, and what it will take to get there.",
 }
 
 export const featuredServices: ServiceCard[] = [
@@ -88,10 +88,5 @@ export const aboutSnippet = {
   quote:
     "We don't manage money for the sake of managing money. We plan with purpose in order to make a real impact and form meaningful relationships.",
   attribution: "Jeff Sinclair, Founder & Wealth Advisor",
-  bullets: [
-    "Planning-First Philosophy: Your plan drives every decision",
-    "Focused Clientele: Every client gets real attention",
-    "High-Impact Stage: We specialize in the years that matter most",
-    "Transparent & Independent: Advice built around your goals",
-  ],
+  body: "Our approach is planning-first — your plan drives every recommendation, not the other way around. We keep our client base intentionally small so every relationship gets real attention, and we specialize in the high-impact years where thoughtful guidance makes the biggest difference.",
 }

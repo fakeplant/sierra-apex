@@ -2,10 +2,8 @@ export const firmStory = {
   eyebrow: "Our story",
   headline: "Built on One Belief: Planning Changes Lives",
   paragraphs: [
-    "Sierra Apex Wealth Advisors wasn't born out of a corporate strategy session or a rebranding initiative. It was built because we saw a gap — a gap between the advice high-income professionals were receiving and the advice they actually needed.",
-    "After years working within the financial industry, we kept seeing the same pattern: talented, hardworking people in their prime earning years were getting investment-heavy, planning-light guidance. Their portfolios were being managed, but their financial lives weren't being led.",
-    "So, we built a firm that would.",
-    "We named this firm after the Sierra peaks not just for the imagery, but for the philosophy — it takes preparation, the right guide, and a clear path to reach the top. That's what we provide.",
+    "Sierra Apex Wealth Advisors wasn't born out of a corporate strategy session or a rebranding initiative. It was built because we saw a gap — a gap between the advice high-income professionals were receiving and the advice they actually needed. After years in the industry, we kept seeing the same pattern: talented, hardworking people getting investment-heavy, planning-light guidance.",
+    "Their portfolios were being managed, but their financial lives weren't being led. So, we built a firm that would. We named it after the Sierra peaks not just for the imagery, but for the philosophy — it takes preparation, the right guide, and a clear path to reach the top. That's what we provide.",
   ],
 }
 

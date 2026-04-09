@@ -7,7 +7,16 @@ export type ChartVariant =
   | "area"
   | "scatter"
   | "steps"
-  | "ring";
+  | "ring"
+  | "candlestick"
+  | "radar"
+  | "treemap"
+  | "streamgraph"
+  | "bubble"
+  | "gauge"
+  | "heatmap"
+  | "grouped"
+  | "ripple";
 
 export type ServiceItem = {
   title: string;
@@ -34,7 +43,7 @@ export const serviceCategories = {
 export const primaryServices: ServiceItem[] = [
   {
     title: "Portfolio Management",
-    chart: "growth",
+    chart: "pie",
     summary:
       "Portfolios built around your risk tolerance, time horizon, and long-term objectives — adjusted as your life evolves.",
     highlights: [
@@ -47,7 +56,7 @@ export const primaryServices: ServiceItem[] = [
   },
   {
     title: "Retirement Planning",
-    chart: "area",
+    chart: "streamgraph",
     summary:
       "A plan designed around the life you want to live, whether retirement is years away or just around the corner.",
     highlights: [
@@ -59,7 +68,7 @@ export const primaryServices: ServiceItem[] = [
   },
   {
     title: "Risk Management",
-    chart: "scatter",
+    chart: "radar",
     summary:
       "Identifying where your financial plan may be vulnerable and putting strategies in place for the unexpected.",
     highlights: [
@@ -75,7 +84,7 @@ export const primaryServices: ServiceItem[] = [
 export const secondaryServices: ServiceItem[] = [
   {
     title: "Estate Strategy",
-    chart: "pie",
+    chart: "treemap",
     summary:
       "A thoughtful plan for passing wealth to the people and causes closest to your heart.",
     highlights: [
@@ -88,7 +97,7 @@ export const secondaryServices: ServiceItem[] = [
   },
   {
     title: "Life Insurance",
-    chart: "bars",
+    chart: "grouped",
     summary:
       "Evaluating coverage options to determine what makes sense for your family and your broader strategy.",
     highlights: [
@@ -101,7 +110,7 @@ export const secondaryServices: ServiceItem[] = [
   },
   {
     title: "HNW Client Guidance",
-    chart: "ring",
+    chart: "gauge",
     summary:
       "Focused strategies designed to address the challenges that come with substantial assets.",
     highlights: [
@@ -153,7 +162,7 @@ export const secondaryServices: ServiceItem[] = [
   },
   {
     title: "Social Security",
-    chart: "steps",
+    chart: "growth",
     summary:
       "Evaluating your options and making a claiming decision that fits your broader retirement plan.",
     highlights: [
@@ -166,7 +175,7 @@ export const secondaryServices: ServiceItem[] = [
   },
   {
     title: "Education Strategies",
-    chart: "growth",
+    chart: "bubble",
     summary:
       "Strategies that fit your education funding goals without sidelining other priorities.",
     highlights: [
@@ -179,7 +188,7 @@ export const secondaryServices: ServiceItem[] = [
   },
   {
     title: "Charitable Giving",
-    chart: "pie",
+    chart: "ripple",
     summary:
       "Tax-smart approaches that align with your values and the causes you care about.",
     highlights: [
@@ -218,7 +227,7 @@ export const secondaryServices: ServiceItem[] = [
   },
   {
     title: "Financial Education",
-    chart: "growth",
+    chart: "heatmap",
     summary:
       "Ongoing resources and conversations to keep you confident in your direction.",
     highlights: [

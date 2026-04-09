@@ -40,12 +40,12 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
         ))}
       </nav>
 
-      <div className="mt-auto pt-8 text-brand-900/60">
+      <div className="mt-auto pt-8 text-brand-900/70">
         {!mobile && (
           <>
             <div className="space-y-1 mb-3 text-xs leading-tight">
               {accountPanel.addressLines.map((line) => (
-                <p key={line} className="text-brand-900/60">
+                <p key={line} className="text-brand-900/70">
                   {line}
                 </p>
               ))}
@@ -54,7 +54,7 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
             <div className="space-y-1 mb-3 text-xs leading-tight">
               <a
                 href={accountPanel.phoneHref}
-                className="block text-brand-900/60 transition-colors hover:text-brand-900"
+                className="block text-brand-900/70 transition-colors hover:text-brand-900"
               >
                 {accountPanel.phoneLabel}
               </a>
@@ -63,7 +63,7 @@ export function SidebarNav({ mobile = false, onNavigate }: SidebarNavProps) {
             <div className="space-y-1 mb-3 text-xs leading-tight">
               <a
                 href={accountPanel.emailHref}
-                className="block text-xs break-all text-brand-900/30 transition-colors hover:text-brand-900/60"
+                className="block text-xs break-all text-brand-900/50 transition-colors hover:text-brand-900/70"
               >
                 {accountPanel.emailLabel}
               </a>

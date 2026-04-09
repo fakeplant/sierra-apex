@@ -39,7 +39,7 @@ export function Accordion({ items }: AccordionProps) {
               <span className="font-serif text-xl tracking-tight text-brand-900 md:text-2xl">
                 {item.question}
               </span>
-              <span className="mt-1 shrink-0 text-brand-900/30">
+              <span className="mt-1 shrink-0 text-brand-900/50">
                 {isOpen ? (
                   <IconMinus size={18} stroke={1.5} />
                 ) : (
@@ -54,7 +54,7 @@ export function Accordion({ items }: AccordionProps) {
               }}
             >
               <div className="overflow-hidden">
-                <p className="pb-6 text-sm leading-7 text-brand-900/60 md:text-base md:leading-8">
+                <p className="pb-6 text-sm leading-7 text-brand-900/70 md:text-base md:leading-8">
                   {item.answer}
                 </p>
               </div>
